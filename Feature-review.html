@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore Riftline, an independent Windows companion for League of Legends. Browse the prototype, simulated matches and data handling details.">
+<title>Riftline · 38 features</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./feature.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#features" data-zh="跳至主要內容">Skip to content</a>
+<header class="mast">
+  <div class="wrap top">
+    <a class="brand" href="./index.html#overview"><svg viewBox="0 0 44 34" width="40" height="32" aria-hidden="true"><path fill="#75eed4" d="M0 33 19 1h10L10 33z"/><path fill="#baacff" d="M17 33 31 9h10L27 33z"/></svg>Riftline</a>
+    <nav aria-label="Main" data-zh-label="導覽">
+      <a href="./index.html#overview" data-zh="產品">Overview</a>
+      <a href="./index.html#review" data-zh="審查資料">Review</a>
+      <a href="./index.html#privacy" data-zh="隱私">Privacy</a>
+      <a href="./index.html#terms" data-zh="條款">Terms</a>
+    </nav>
+    <div class="language" aria-label="Language" data-zh-label="語言" role="group">
+      <button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" lang="zh-Hant" data-lang="zh" aria-pressed="false">繁中</button>
+    </div>
+  </div>
+</header>
+<main id="features"><div class="wrap" style="padding:50px 0 0">
+<p class="eyebrow" data-zh="Windows 私人測試版">Windows prototype</p>
+<h1 style="max-width:none;font-size:clamp(2.2rem,5.5vw,4.4rem)" data-zh="38 項功能總覽">38 features at a glance</h1>
+<p class="copy" style="max-width:80ch" data-zh="這份清單涵蓋私人原型、離線模擬及選配實驗。連線版可能修改遊戲設定。部分功能仍未通過實機驗證。Riftline 尚未公開發行或獲 Riot 核准。">This overview covers the private prototype, offline simulations and optional experiments. Connected features can change game settings. Some functions remain unverified. Riftline is unreleased and has no Riot approval.</p>
+<div class="actions" style="flex-wrap:wrap"><a class="primary" href="./gallery.html" data-zh="瀏覽畫面">Explore screens</a><a class="secondary" href="./Prototype.html" data-zh="預覽通知">Preview alerts</a></div>
+</div><section class="wrap policy" id="P"><div><h2 data-zh="選角與賽前準備">Before the match</h2></div><ol><li id="P01"><span><a href="#P01">P01</a></span><div data-zh="雙語搜尋、收藏、儲存配置與情境預覽">Languages, favorites, saved builds and simulated previews</div></li>
+<li id="P02"><span><a href="#P02">P02</a></span><div data-zh="分路強度、伺服器、牌位與歷史樣本數">Lane tiers, region and rank filters with historical sample sizes</div></li>
+<li id="P03"><span><a href="#P03">P03</a></span><div data-zh="區域統計、全球備援與資料來源比較">Regional statistics with global fallback and source comparison</div></li>
+<li id="P04"><span><a href="#P04">P04</a></span><div data-zh="可見選角、禁用與單中候補席">Draft view with revealed picks, bans and ARAM bench choices</div></li>
+<li id="P05"><span><a href="#P05">P05</a></span><div data-zh="預估分路與自行指定對手">Estimated lane assignments with manual matchup selection</div></li>
+<li id="P06"><span><a href="#P06">P06</a></span><div data-zh="模擬選角、對位剋制及選角與禁用建議">Draft simulation, counters and alternative picks and bans</div></li>
+<li id="P07"><span><a href="#P07">P07</a></span><div data-zh="依分路與模式提供符文、技能和裝備配置">Rune, spell, skill and item presets by role and mode</div></li>
+<li id="P08"><span><a href="#P08">P08</a></span><div data-zh="依對位與陣容建議裝備、散件與合成費用">Matchup and team-specific builds with components and costs</div></li></ol></section>
+<section class="wrap policy" id="W"><div><h2 data-zh="用戶端變更">Client changes</h2></div><ol><li id="W01"><span><a href="#W01">W01</a></span><div data-zh="新增、編輯與啟用符文頁">Rune page creation, editing and activation</div></li>
+<li id="W02"><span><a href="#W02">W02</a></span><div data-zh="鎖定英雄後自動匯入符文，預設開啟">Automatic rune import on champion lock, enabled by default</div></li>
+<li id="W03"><span><a href="#W03">W03</a></span><div data-zh="召喚師技能、D/F 互換與選配自動匯入">Summoner spell setup, D/F swap and optional automatic import</div></li>
+<li id="W04"><span><a href="#W04">W04</a></span><div data-zh="自動匯入基礎與對位道具組，對局中可能更新">Automatic base and matchup item sets, including in-game updates</div></li>
+<li id="W05"><span><a href="#W05">W05</a></span><div data-zh="本機道具組檔案可能影響同一安裝下的其他帳號">Local item-set files that may affect other accounts on the same installation</div></li>
+<li id="W06"><span><a href="#W06">W06</a></span><div data-zh="顯示偏好與持續生效的小地圖計時設定">Display preferences and persistent minimap timer settings</div></li></ol></section>
+<section class="wrap policy" id="L"><div><h2 data-zh="遊戲內資訊">In-game displays</h2></div><ol><li id="L01"><span><a href="#L01">L01</a></span><div class="reading"><strong data-zh="隊伍小卡">Team panels</strong><p data-zh="查看補兵、視野、參團與輔助裝進度。雙方與分路價差按已購裝備計算。">Compare farm, vision, kill participation and support-item progress. Team and lane value gaps count purchased items only.</p></div></li>
+<li id="L02"><span><a href="#L02">L02</a></span><div class="reading"><strong data-zh="Tab 對位卡">Tab matchup cards</strong><p data-zh="按住 Tab 查看剋制對位、分時勝率與強勢期，放開收起。">Hold Tab for counters and historical win rates by game duration. Release to hide.</p></div></li>
+<li id="L03"><span><a href="#L03">L03</a></span><div class="reading"><strong data-zh="單挑提示 · 實驗中">Duel indicator · experimental</strong><p data-zh="依存活狀態、等級和裝備價值標出一名對手，無法保證單挑結果。">Highlights one opponent based on survival, level and items. It cannot predict a duel.</p></div></li>
+<li id="L04"><span><a href="#L04">L04</a></span><div class="reading"><strong data-zh="小地圖倒數">Minimap timers</strong><p data-zh="依事件和遊戲時間追蹤物件、兵營與主堡雙塔。啟用後不必按 Tab。">Game events drive objective, inhibitor and Nexus turret timers. Enabled markers stay visible without Tab.</p></div></li>
+<li id="L05"><span><a href="#L05">L05</a></span><div class="reading"><strong data-zh="野怪倒數 · 實驗中">Camp estimates · experimental</strong><p data-zh="從小地圖可見的圖示與秒數推估，可能漏判清營時間。">Reads visible markers and digits. Clears can be missed and timing may be inaccurate.</p></div></li>
+<li id="L06"><span><a href="#L06">L06</a></span><div class="reading"><strong data-zh="單中戰況小卡">ARAM and Mayhem panels</strong><p data-zh="一般單中與大混戰可切換戰況面板，查看存活人數、預計重生順序和隊伍數據。">Toggle a compact view of survivors, expected respawn order and team statistics.</p></div></li>
+<li id="L07"><span><a href="#L07">L07</a></span><div class="reading"><strong data-zh="治癒聖物 · 選配測試">Health relics · optional test</strong><p data-zh="開啟補血包辨識，按住 Tab 讓計時可見。成功同步後放開仍會倒數。">Enable recognition and hold Tab to expose timers. A successful reading continues counting down after release.</p></div></li>
+<li id="L08"><span><a href="#L08">L08</a></span><div class="reading"><strong data-zh="大混戰圖鑑">Mayhem guide</strong><p data-zh="依英雄、效果與稀有度查找增幅，查看編輯搭配與整體選用率分級。">Search by champion, effect or rarity. Compare editorial pairings and overall pick-rate tiers.</p></div></li>
+<li id="L09"><span><a href="#L09">L09</a></span><div class="reading"><strong data-zh="增幅標籤 · 實驗中">Offer badges · experimental</strong><p data-zh="開啟圖示辨識，可加開卡名辨識。三選一、四選一、重抽更新與選後隱藏仍待實機驗證。">Enable icons and optionally titles. Three- and four-card detection, reroll updates and dismissal still need live verification.</p></div></li>
+<li id="L10"><span><a href="#L10">L10</a></span><div class="reading"><strong data-zh="浮窗操作">Overlay controls</strong><p data-zh="Ctrl + Shift + H 切換顯示。拖曳標題移動，按 − 或 + 收合與展開。視窗與無邊框可見，獨佔全螢幕測試未通過。">Ctrl + Shift + H toggles display. Drag the title or use − and + to collapse or expand. Windowed and borderless worked. Exclusive fullscreen failed testing.</p></div></li>
+<li id="L11"><span><a href="#L11">L11</a></span><div class="reading"><strong data-zh="Windows 遊戲列 · 選配">Game Bar · optional</strong><p data-zh="釘選小工具仍待安裝與實機驗證。">The experimental pinned widget still needs installation and in-game testing.</p></div></li>
+<li id="L12"><span><a href="#L12">L12</a></span><div class="reading"><strong data-zh="Overwolf · 選配">Overwolf · optional</strong><p data-zh="測試小面板與增幅辨識整合。平台權限尚待確認。">Panel and augment integration is experimental. Platform access is unconfirmed.</p></div></li></ol></section>
+<section class="wrap policy" id="N"><div><h2 data-zh="隊友與對手動態">Team and opponent alerts</h2><p class="copy" data-zh="各模式均列入請審。下列功能仍在測試，各模式的實際表現尚待驗證。">Review is requested for all modes. These features are in testing and have yet to be verified across queues.</p><div class="resource"><a class="download" href="./Prototype.html" data-zh="觀看 12 秒通知模擬">Watch the 12-second replay</a></div><p class="meta"><a href="./index.html#live" data-zh="回到遊戲內預覽">Back to the in-game preview</a></p></div><ol><li id="N01"><span><a href="#N01">N01</a></span><div class="reading"><strong data-zh="自身狀態">Your status</strong><p data-zh="首個技能、血量降至 50% 以下，或 3 秒內損失至少 30% 最大生命。魔量降至 50% 與 25% 時分級提醒。">First ability, health below 50%, or a loss of at least 30% of max health in 3 seconds. Mana alerts at 50% and 25%.</p></div></li>
+<li id="N02"><span><a href="#N02">N02</a></span><div class="reading"><strong data-zh="隊友血魔量">Ally health and mana</strong><p data-zh="低於 50% 生命或魔量降至 50% 和 25% 時提示。缺少讀數時依可見狀態條估算，可能漏報。">Alerts below 50% health and at 50% and 25% mana. Estimates from visible bars can be inaccurate or unavailable.</p></div></li>
+<li id="N03"><span><a href="#N03">N03</a></span><div class="reading"><strong data-zh="目擊通報 · 實驗中">Sightings · experimental</strong><p data-zh="按英雄選擇通報區域，已確認的敵方打野預設全圖。僅辨識可見頭像，同區 8 秒內不重複。">Choose zones per opponent. A confirmed jungler defaults to all zones. Only visible portraits count, with an 8-second repeat delay per zone.</p></div></li>
+<li id="N04"><span><a href="#N04">N04</a></span><div class="reading"><strong data-zh="敵方血量 · 實驗中">Enemy health · experimental</strong><p data-zh="只估算鏡頭內選取的敵人。預設低於 50% 時可點擊複製文字，門檻可調，不會自動發話。">Estimates the visible selected target. Below 50% by default, click to copy. The threshold is adjustable. Nothing is sent automatically.</p></div></li>
+<li id="N05"><span><a href="#N05">N05</a></span><div class="reading"><strong data-zh="純文字通知">Text feed</strong><p data-zh="敵紅友藍，最多 3 則往上淡出。滑過可拖曳、調字級或展開「紀錄」，本場最多保留 1,000 則。">Red enemy and blue ally names. Up to three lines scroll and fade. Hover to drag, resize or open up to 1,000 session entries.</p></div></li>
+<li id="N06"><span><a href="#N06">N06</a></span><div class="reading"><strong data-zh="離線通知模擬">Offline alert lab</strong><p data-zh="模擬隊友一等技能、掉血與目擊。尚未驗證隊友一等技能的即時偵測。">Simulates teammate first abilities, health loss and sightings. Live teammate ability detection is unverified.</p></div></li></ol></section>
+<section class="wrap policy" id="H"><div><h2 data-zh="賽後與診斷">Postgame and diagnostics</h2></div><ol><li id="H01"><span><a href="#H01">H01</a></span><div data-zh="近期與賽季戰績，標示資料涵蓋範圍。紀錄可能不完整。">Recent and season history with coverage indicators. Records may be incomplete.</div></li>
+<li id="H02"><span><a href="#H02">H02</a></span><div data-zh="使用本機遊戲紀錄補查對局">Local history recovery using game logs</div></li>
+<li id="H03"><span><a href="#H03">H03</a></span><div data-zh="補查缺漏對局的獨立開發實驗">Separate developer experiment for missing match records</div></li>
+<li id="H04"><span><a href="#H04">H04</a></span><div data-zh="單場戰報、MVP 與 ACE 獎項">Match recap and single-game MVP and ACE awards</div></li>
+<li id="H05"><span><a href="#H05">H05</a></span><div data-zh="已完成對局的個人表現比較">Personal performance comparisons across completed games</div></li>
+<li id="H06"><span><a href="#H06">H06</a></span><div data-zh="本機診斷與測試資料匯出">Local diagnostics and optional test exports</div></li></ol></section></main><footer>
+  <div class="wrap footer-content">
+    <div class="foot-links"><strong>Riftline</strong><a href="./index.html#privacy" data-zh="隱私">Privacy</a><a href="./index.html#terms" data-zh="條款">Terms</a><a href="#features" data-zh="回到頁首 ↑">Back to top ↑</a></div>
+    <p lang="en">Riftline isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    <p class="zh-only" lang="zh-Hant" hidden>Riftline 未獲 Riot Games 背書，內容不代表 Riot Games 或任何參與製作、管理 Riot Games 相關產品的人員的立場。Riot Games 與相關產品均為 Riot Games, Inc. 的商標或註冊商標。</p>
+  </div>
+</footer>
+</body>
+</html>
