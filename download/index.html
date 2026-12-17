@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
-  <title>Riftline V13 · Windows 下載</title>
-  <meta name="description" content="下載 Riftline V13 繁體中文 Windows 安裝檔，查看安裝步驟、版本資料和 SHA-256。">
+  <title>Riftline V14 · Windows 下載</title>
+  <meta name="description" content="下載 Riftline V14 繁體中文 Windows 安裝檔，查看安裝步驟、版本資料和 SHA-256。">
   <style>
     *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse 72% 57% at 88% -16%,#203d47,transparent),#0b111c;color:#f6f8ff;font:16px/1.75 system-ui,"Microsoft JhengHei",sans-serif}
     body,button{font-family:system-ui,"Microsoft JhengHei",sans-serif}
@@ -34,13 +34,13 @@
 <main>
   <section class="release">
     <p class="eyebrow" data-en="WINDOWS 10 / 11 · x64 · BETA">WINDOWS 10 / 11 · x64 · 公開測試版</p>
-    <h1>Riftline <span>V13</span></h1>
+    <h1>Riftline <span>V14</span></h1>
     <p class="subtitle" data-en="The full Windows app for draft matchups, item sets, in-game overlays and post-game reviews.">完整連線版，提供選角對位、裝備組合、遊戲浮窗與賽後回顧。</p>
     <div class="downloads">
-      <a class="primary" href="./Riftline-V13-x64.msi" download><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-en="Download for Windows">下載 Windows 安裝檔</span></a>
-      <a href="https://raw.githubusercontent.com/ievolnds/riftline/main/download/Riftline-V13-x64.msi" data-en="Alternate download">備用下載</a>
+      <a class="primary" href="./Riftline-V14-x64.msi" download><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-en="Download for Windows">下載 Windows 安裝檔</span></a>
+      <a href="https://raw.githubusercontent.com/ievolnds/riftline/main/download/Riftline-V14-x64.msi" data-en="Alternate download">備用下載</a>
     </div>
-    <p class="meta">Riftline-V13-x64.msi　·　17.8 MB　·　0.8.2.13</p>
+    <p class="meta">Riftline-V14-x64.msi　·　17.8 MB　·　0.8.3.14</p>
     <p class="alert" data-en="This installer is unsigned. Windows may show an unknown publisher warning. Check the file hash before opening.">安裝檔尚未簽章，Windows 可能顯示「未知的發行者」。請先核對下方檔案雜湊值。</p>
   </section>
   <section class="guide">
@@ -48,23 +48,24 @@
       <h2 data-en="Getting started">安裝與啟動</h2>
       <ol>
         <li data-en="Close any previous copy of Riftline. Open the downloaded MSI and follow the Traditional Chinese installer.">先關閉舊版 Riftline。開啟下載的 MSI，依照繁中安裝精靈操作。</li>
-        <li data-en="Launch Riftline V13 from your desktop or Start menu. Review import and overlay preferences.">從桌面或開始功能表開啟 Riftline V13，檢查偏好設定中的自動匯入與浮窗選項。</li>
+        <li data-en="Launch Riftline V14 from your desktop or Start menu. Review import and overlay preferences.">從桌面或開始功能表開啟 Riftline V14，檢查偏好設定中的自動匯入與浮窗選項。</li>
         <li data-en="Open League and try Practice Tool in borderless or windowed mode. Hold Tab to see the item value gap.">開啟英雄聯盟，在練習工具中以無邊框或視窗模式試用。按住 Tab 查看裝備價差。</li>
       </ol>
     </article>
     <article>
       <h2 data-en="Before playing">使用前請留意</h2>
       <p data-en="The app reads local client data and parts of the game screen. Depending on your settings, it can change runes, spells, item sets and HUD options.">程式會讀取本機用戶端資料和部分遊戲畫面，可依設定修改符文、召喚師技能、裝備組合和介面選項。</p>
-      <p data-en="Match alerts are limited to custom games and Practice Tool. The app is independent and has no Riot endorsement.">對局通知僅在自訂或練習對局啟用。本工具由第三方獨立開發，未獲 Riot 背書。</p>
+      <p data-en="Match alerts now also work in normal, ranked, ARAM and ARAM Mayhem matches when game data is available. Location alerts are specific to Summoner’s Rift.">遊戲提供所需資料時，一般對戰、單雙與彈性積分、ARAM 和 ARAM 大混戰配對也可使用對局通知。區域目擊僅適用於召喚峽谷。</p>
+
       <small data-en="Uninstall through Windows Settings. Preferences, history and changes already applied to League are retained.">可從 Windows 設定解除安裝。個人偏好、歷史紀錄和已匯入遊戲的設定會保留。</small>
     </article>
   </section>
   <details>
     <summary data-en="Verify the installer with SHA-256">核對安裝檔 SHA-256</summary>
     <p data-en="Open PowerShell in the download folder and run the command below. The result must match all 64 characters.">在下載資料夾開啟 PowerShell 並執行下列指令。結果應與下方 64 碼完全一致，不分大小寫。</p>
-    <code>Get-FileHash .\Riftline-V13-x64.msi -Algorithm SHA256</code>
-    <p><code>4ddb2569fca12ff68c6354bedfedbf1dc896c19b209a5dc8697d9e24ed6578b4</code></p>
-    <a href="./Riftline-V13-x64.msi.sha256" download data-en="Save checksum file">下載校驗檔</a>
+    <code>Get-FileHash .\Riftline-V14-x64.msi -Algorithm SHA256</code>
+    <p><code>28a3a4754e649d6c3c541d6a96255df1a87e1abd9d613450548dc897f9baf3b9</code></p>
+    <a href="./Riftline-V14-x64.msi.sha256" download data-en="Save checksum file">下載校驗檔</a>
   </details>
 </main>
 <footer>
@@ -76,7 +77,7 @@ const language = document.querySelector('#language');
 const lines = Array.from(document.querySelectorAll('[data-en]'), el => [el,el.textContent]);
 function showEnglish(en) {
   document.documentElement.lang = en ? 'en' : 'zh-Hant';
-  document.title = en ? 'Riftline V13 · Windows download' : 'Riftline V13 · Windows 下載';
+  document.title = en ? 'Riftline V14 · Windows download' : 'Riftline V14 · Windows 下載';
   lines.forEach(([el,zh]) => { el.textContent = en ? el.dataset.en : zh; });
   language.textContent = en ? '繁體中文' : 'English';
 }
