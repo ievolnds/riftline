@@ -26,7 +26,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP"
           read_file() {
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/download/$1?ref=$GITHUB_SHA"
+            curl --fail --silent --show-error --location --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/download/$1"
           }
           read_file stable-v1.txt > stable-v1.txt
           mapfile -t fields < stable-v1.txt
