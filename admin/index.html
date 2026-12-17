@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<title>下載統計 · Riftline</title>
+<style>
+*{box-sizing:border-box}
+:root{--mint:#75eed4;--sub:#afbed2;--line:#2a384c}
+body{margin:0;color:#f6f8ff;background:radial-gradient(ellipse at 85% 0,#15333d 0,transparent 39%),#0b111c;min-height:100vh;font:16px/1.65 system-ui,"Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{width:min(92%,940px);margin:auto}
+header,.brand,.heading,button,.small{display:flex;align-items:center;gap:10px}
+header,.heading,footer{justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid var(--line);font-size:14px}
+.brand{font-size:22px;font-weight:750;letter-spacing:-.6px;color:white}
+a{color:var(--mint);text-decoration:none}
+a:hover{text-decoration:underline}
+.heading{margin:40px 0 22px;flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4.5vw,38px);letter-spacing:.02em;line-height:1.4}
+h2{font-size:19px;padding:18px 24px}
+button{font:inherit;font-size:14px;font-weight:650;padding:10px 16px;background:#172c33;border:1px solid #3a6868;color:var(--mint);border-radius:10px;cursor:pointer}
+button:hover{background:#224348}
+button:disabled{opacity:.6;cursor:wait}
+.small,.note,footer{color:var(--sub);font-size:14px}
+.small{margin-top:5px}
+.small:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.small[data-state="ok"]:before{background:var(--mint)}
+.small[data-state="error"]{color:#ffc4a6}
+.cards{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+article,section{background:#111b2a;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+article{position:relative;padding:23px 26px}
+article:first-child{background:linear-gradient(115deg,#133236,#102129);border-color:#2e5255}
+article svg{position:absolute;top:25px;right:26px;color:var(--mint)}
+strong{display:block;color:var(--mint);font-size:clamp(38px,6vw,54px);line-height:1.45;letter-spacing:-.03em}
+article+article strong{color:#c6bcff}
+section{margin:22px 0 20px}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}
+th,td{border-top:1px solid var(--line);padding:16px 24px}
+th{font-size:13px;background:#0e1724;color:var(--sub);padding-block:10px;font-weight:500}
+th:nth-child(n+3),td:nth-child(n+3){text-align:right}
+td:nth-child(3){font-weight:700}
+td:last-child{color:var(--sub)}
+td[colspan]{text-align:center;padding:30px 14px}
+td span{font-size:13px;color:var(--sub);margin-left:12px}
+footer{display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:20px 0 32px;margin-top:32px}
+@media(max-width:630px){
+header{padding:16px 0}.heading{margin:25px 0 16px;align-items:flex-start;position:relative}
+button{position:absolute;right:0;top:0;padding:8px 10px}
+.cards{gap:10px;grid-template-columns:1fr 1fr}
+article{padding:16px 12px;font-size:14px}article svg{display:none}
+.note,.small{font-size:13px}
+th,td{font-size:13px;padding:12px 6px}th:first-child,td:first-child{padding-left:12px}th:last-child,td:last-child{padding-right:12px}
+td span{display:block;margin:0;font-size:11px}h2{padding:14px 12px;font-size:17px}
+}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://ievolnds.github.io/riftline/"><svg viewBox="0 0 44 34" width="36" height="30" aria-hidden="true"><path fill="#75eed4" d="M0 33 19 1h10L10 33z"/><path fill="#baacff" d="M17 33 31 9h10L27 33z"/></svg>Riftline</a>
+<a href="https://ievolnds.github.io/riftline/download/">前往下載頁 ↗</a></header>
+<main>
+<div class="heading">
+<div><h1>下載統計</h1><p class="small" id="status" role="status">正在讀取 GitHub 資料…</p></div>
+<button type="button" id="refresh"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10a9 9 0 1 0-1 6M21 4v6h-6"/></svg>重新整理</button>
+</div>
+<div class="cards">
+<article>累計下載次數
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+<strong id="total">—</strong><p class="note">自 2026/12/17 起</p></article>
+<article>最新版下載次數<strong id="latest">—</strong><p class="note" id="version">Windows x64</p></article>
+</div>
+<section>
+<h2>各版本明細</h2>
+<table aria-label="各版本 Windows 安裝檔下載次數">
+<thead><tr><th>版本</th><th>上架日期</th><th>下載次數</th><th>占比</th></tr></thead>
+<tbody id="rows"><tr><td colspan="4">等待資料</td></tr></tbody>
+</table>
+</section>
+<p class="note">僅計算 GitHub Releases 上的 Windows 安裝檔，包含官網主載點與直接下載。重複下載會累計，無法推算使用人數或安裝台數。</p>
+<p class="note">備用載點、舊版直連和程式內更新均未計入。日期與時間採台灣時間。</p>
+<noscript>請啟用 JavaScript 以讀取統計。</noscript>
+</main>
+<footer><span>Riftline · 公開唯讀統計</span><a href="https://github.com/ievolnds/riftline/releases">GitHub Releases ↗</a></footer>
+<script>
+'use strict'
+const byId = id => document.getElementById(id)
+const number = new Intl.NumberFormat('zh-TW')
+const date = new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'})
+const time = new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})
+const repo = 'ievolnds/riftline'
+let loaded = false
+
+async function readReleases(signal) {
+  const versions = new Map()
+  for (let page=1; ; page++) {
+    const response = await fetch('https://api.github.com/repos/'+repo+'/releases?per_page=100&page='+page,
+      {cache:'no-store',credentials:'omit',signal})
+    if (!response.ok) throw new Error(String(response.status))
+    const releases = await response.json()
+    if (!Array.isArray(releases)) throw new Error('Invalid response')
+    for (const release of releases) {
+      const match = /^v(\d+\.\d+\.\d+\.(\d+))$/.exec(release.tag_name)
+      if (!match || release.draft || release.prerelease) continue
+      const file = release.assets.find(a => a.name==='Riftline-V'+match[2]+'-x64.msi' && a.state==='uploaded')
+      if (!file) continue
+      const created = Date.parse(file.created_at)
+      const count = file.download_count
+      if (!Number.isFinite(created) || !Number.isSafeInteger(count) || count<0) throw new Error('Invalid asset')
+      versions.set(match[1], {version:match[1],label:'V'+match[2],created,count})
+    }
+    if (releases.length<100) break
+  }
+  return Array.from(versions.values()).sort((a,b)=>b.version.localeCompare(a.version,'en',{numeric:true}))
+}
+
+function emptyRow(message) {
+  const row = document.createElement('tr')
+  const cell = row.insertCell()
+  cell.colSpan = 4
+  cell.textContent = message
+  byId('rows').replaceChildren(row)
+}
+
+function display(items) {
+  const total = items.reduce((sum,item)=>sum+item.count,0)
+  const latest = items[0]
+  byId('total').textContent = latest ? number.format(total) : '—'
+  byId('latest').textContent = latest ? number.format(latest.count) : '—'
+  byId('version').textContent = latest ? latest.label+' · '+latest.version : 'Windows x64'
+  if (!latest) return emptyRow('尚無已發布的安裝檔')
+  const rows = items.map(item=>{
+    const row = document.createElement('tr')
+    const link = document.createElement('a')
+    link.href = 'https://github.com/'+repo+'/releases/tag/v'+item.version
+    link.textContent = item.label+' ↗'
+    const version = document.createElement('span')
+    version.textContent = item.version
+    row.insertCell().append(link,version)
+    row.insertCell().textContent = date.format(item.created)
+    row.insertCell().textContent = number.format(item.count)
+    row.insertCell().textContent = total ? (100*item.count/total).toFixed(1)+'%' : '—'
+    return row
+  })
+  byId('rows').replaceChildren(...rows)
+}
+
+async function refresh() {
+  const status = byId('status')
+  const button = byId('refresh')
+  if (button.disabled) return
+  button.disabled = true
+  status.dataset.state = 'loading'
+  status.textContent = '正在讀取 GitHub 資料…'
+  const controller = new AbortController()
+  const timer = setTimeout(()=>controller.abort(),15000)
+  try {
+    display(await readReleases(controller.signal))
+    loaded = true
+    const now = new Date()
+    status.dataset.state = 'ok'
+    status.textContent = '更新於 '+date.format(now)+' '+time.format(now)
+  } catch (error) {
+    status.dataset.state = 'error'
+    const reason = ['403','429'].includes(error.message) ? 'GitHub 暫時限制存取' : '無法更新統計'
+    status.textContent = reason + (loaded ? '，目前顯示上次結果' : '，請稍後重試')
+    if (!loaded) emptyRow('讀取失敗，請重新整理')
+  } finally {
+    clearTimeout(timer)
+    button.disabled = false
+  }
+}
+byId('refresh').addEventListener('click',refresh)
+refresh()
+</script>
+</body>
+</html>
