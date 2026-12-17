@@ -1,0 +1,47 @@
+name: Publish verified Riftline installer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'download/stable-v1.txt'
+      - '.github/workflows/installer.yml'
+permissions:
+  contents: write
+concurrency:
+  group: riftline-windows-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'ievolnds/riftline'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the Windows release and attach its MSI
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          read_file() {
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/download/$1?ref=$GITHUB_SHA"
+          }
+          read_file stable-v1.txt > stable-v1.txt
+          mapfile -t fields < stable-v1.txt
+          [[ ${#fields[@]} == 5 && ${fields[0]} == Riftline-x64-msi-v1 ]]
+          version=${fields[1]}
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "${fields[2]}" =~ ^[0-9]+$ && "${fields[3]}" =~ ^[0-9a-f]{64}$ ]]
+          file="Riftline-V${version##*.}-x64.msi"
+          tag="v$version"
+          read_file "$file" > "$file"
+          [[ $(stat -c %s "$file") == "${fields[2]}" ]]
+          printf '%s  %s\n' "${fields[3]}" "$file" | sha256sum --check -
+          if gh release view "$tag" --json assets > existing.json 2>/dev/null; then
+            jq -e --arg file "$file" --arg hash "sha256:${fields[3]}" '.assets | any(.name==$file and .digest==$hash)' existing.json
+            exit 0
+          fi
+          printf 'Windows 10 / 11 x64 · 繁體中文\n\n[安裝說明與備用下載](https://ievolnds.github.io/riftline/download/)\n\nSHA-256 `%s`\n' "${fields[3]}" > notes.md
+          gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "Riftline V${version##*.} · Windows x64" --notes-file notes.md
